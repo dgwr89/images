@@ -31,7 +31,7 @@ check "git" git --version
 check "git-location" sh -c "which git | grep /usr/local/bin/git"
 
 git_version=$(git --version)
-check-version-ge "git-requirement" "${git_version}" "git version 2.39.2"
+check-version-ge "git-requirement" "${git_version}" "git version 2.40.1"
 
 check "set-git-config-user-name" sh -c "sudo git config --system user.name devcontainers"
 check "gitconfig-file-location" sh -c "ls /etc/gitconfig"
@@ -40,7 +40,11 @@ check "gitconfig-contains-name" sh -c "cat /etc/gitconfig | grep 'name = devcont
 check "usr-local-etc-config-does-not-exist" test ! -f "/usr/local/etc/gitconfig"
 
 setuptools_version=$(python -c "import setuptools; print(setuptools.__version__)")
-check-version-ge "setuptools-requirement" "${setuptools_version}" "65.5.1"
+check-version-ge "setuptools-requirement" "${setuptools_version}" "75.6.0"
+
+# https://github.com/advisories/GHSA-2mqj-m65w-jghx
+gitpython_version=$(python -c "import git; print(git.__version__)")
+check-version-ge "gitpython-requirement" "${gitpython_version}" "3.1.41"
 
 # Report result
 reportResults

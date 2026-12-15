@@ -11,7 +11,7 @@ check "node" node --version
 sudo rm -f yarn.lock
 check "yarn" yarn install
 sudo rm -f package-lock.json
-check "eslint" eslint --no-eslintrc -c .eslintrc.json src/server.ts
+check "eslint" eslint --no-warn-ignored src/server.ts
 check "typescript" npm run compile
 check "test-project" npm run test
 npm config delete prefix
@@ -23,7 +23,7 @@ check "git" git --version
 check "git-location" sh -c "which git | grep /usr/local/bin/git"
 
 git_version=$(git --version)
-check-version-ge "git-requirement" "${git_version}" "git version 2.39.2"
+check-version-ge "git-requirement" "${git_version}" "git version 2.40.1"
 
 check "set-git-config-user-name" sh -c "sudo git config --system user.name devcontainers"
 check "gitconfig-file-location" sh -c "ls /etc/gitconfig"

@@ -5,9 +5,9 @@
                 "Type": "linux",
                 "Linux": {
                     "Name": "yarn",
-                    "Version": "1.22.19-1",
+                    "Version": "1.22.22-1",
                     "Distribution": "debian",
-                    "Release": "11",
+                    "Release": "12",
                     "Pool-URL": "https://dl.yarnpkg.com/debian",
                     "Key-URL": "https://dl.yarnpkg.com/debian/pubkey.gpg"
                 }
@@ -18,7 +18,7 @@
                 "Type": "Pip",
                 "Pip": {
                     "Name": "joblib",
-                    "Version": "1.2.0"
+                    "Version": "1.4.2"
                 }
             }
         },
@@ -27,7 +27,7 @@
                 "Type": "Pip",
                 "Pip": {
                     "Name": "cookiecutter",
-                    "Version": "2.1.1"
+                    "Version": "2.6.0"
                 }
             }
         },
@@ -36,7 +36,7 @@
                 "Type": "Pip",
                 "Pip": {
                     "Name": "cryptography",
-                    "Version": "39.0.1"
+                    "Version": "43.0.3"
                 }
             }
         },
@@ -45,7 +45,7 @@
                 "Type": "Pip",
                 "Pip": {
                     "Name": "mistune",
-                    "Version": "2.0.5"
+                    "Version": "3.1.2"
                 }
             }
         },
@@ -54,7 +54,7 @@
                 "Type": "Pip",
                 "Pip": {
                     "Name": "numpy",
-                    "Version": "1.24.2"
+                    "Version": "1.26.4"
                 }
             }
         },
@@ -63,7 +63,7 @@
                 "Type": "Pip",
                 "Pip": {
                     "Name": "certifi",
-                    "Version": "2022.12.7"
+                    "Version": "2025.1.31"
                 }
             }
         },
@@ -72,16 +72,7 @@
                 "Type": "Pip",
                 "Pip": {
                     "Name": "setuptools",
-                    "Version": "67.4.0"
-                }
-            }
-        },
-        {
-            "Component": {
-                "Type": "Pip",
-                "Pip": {
-                    "Name": "future",
-                    "Version": "0.18.3"
+                    "Version": "75.1.0"
                 }
             }
         },
@@ -90,7 +81,7 @@
                 "Type": "Pip",
                 "Pip": {
                     "Name": "wheel",
-                    "Version": "0.38.4"
+                    "Version": "0.44.0"
                 }
             }
         },
@@ -99,7 +90,7 @@
                 "Type": "Pip",
                 "Pip": {
                     "Name": "nbconvert",
-                    "Version": "7.2.9"
+                    "Version": "7.16.4"
                 }
             }
         },
@@ -107,8 +98,60 @@
             "Component": {
                 "Type": "Pip",
                 "Pip": {
-                    "Name": "py",
-                    "Version": "1.11.0"
+                    "Name": "py"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "Pip",
+                "Pip": {
+                    "Name": "pyOpenssl"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "Pip",
+                "Pip": {
+                    "Name": "Werkzeug",
+                    "Version": "3.0.3"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "Pip",
+                "Pip": {
+                    "Name": "requests",
+                    "Version": "2.32.3"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "Pip",
+                "Pip": {
+                    "Name": "tornado",
+                    "Version": "6.4.2"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "Pip",
+                "Pip": {
+                    "Name": "transformers",
+                    "Version": "4.45.2"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "Pip",
+                "Pip": {
+                    "Name": "jupyter_server",
+                    "Version": "2.14.1"
                 }
             }
         },
@@ -118,7 +161,7 @@
                 "Git": {
                     "Name": "Oh My Zsh!",
                     "repositoryUrl": "https://github.com/ohmyzsh/ohmyzsh",
-                    "commitHash": "69b5737daf0448ad7e6686174638be74f86afdec"
+                    "commitHash": "69a6359f7cf8978d464573fb7b023ee3cd00181a"
                 }
             }
         },
@@ -127,7 +170,7 @@
                 "Type": "other",
                 "Other": {
                     "Name": "git",
-                    "Version": "2.39.2",
+                    "Version": "2.47.1",
                     "DownloadUrl": "https://github.com/git/git"
                 }
             }
@@ -148,7 +191,17 @@
                 "Git": {
                     "Name": "Oh My Zsh!",
                     "repositoryUrl": "https://github.com/ohmyzsh/ohmyzsh",
-                    "commitHash": "14978859c5b8d9385c9b836cd09c97cc08b6035b"
+                    "commitHash": "1c2127727af0ac452292f844ee32306f12906d03"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "other",
+                "Other": {
+                    "Name": "git",
+                    "Version": "2.48.1",
+                    "DownloadUrl": "https://github.com/git/git"
                 }
             }
         },
@@ -157,7 +210,7 @@
                 "Type": "other",
                 "Other": {
                     "Name": "Docker Image: alpine",
-                    "Version": "3.17",
+                    "Version": "3.21",
                     "DownloadUrl": "https://hub.docker.com/_/alpine"
                 }
             }
@@ -167,7 +220,7 @@
                 "Type": "other",
                 "Other": {
                     "Name": "Docker Image: alpine",
-                    "Version": "3.16",
+                    "Version": "3.20",
                     "DownloadUrl": "https://hub.docker.com/_/alpine"
                 }
             }
@@ -177,7 +230,7 @@
                 "Type": "other",
                 "Other": {
                     "Name": "Docker Image: alpine",
-                    "Version": "3.15",
+                    "Version": "3.19",
                     "DownloadUrl": "https://hub.docker.com/_/alpine"
                 }
             }
@@ -187,7 +240,7 @@
                 "Type": "other",
                 "Other": {
                     "Name": "Docker Image: alpine",
-                    "Version": "3.14",
+                    "Version": "3.18",
                     "DownloadUrl": "https://hub.docker.com/_/alpine"
                 }
             }
@@ -197,7 +250,7 @@
                 "Type": "other",
                 "Other": {
                     "Name": "Docker Image: buildpack-deps",
-                    "Version": "buster-curl",
+                    "Version": "bookworm-curl",
                     "DownloadUrl": "https://hub.docker.com/_/buildpack-deps"
                 }
             }
@@ -208,6 +261,16 @@
                 "Other": {
                     "Name": "Docker Image: buildpack-deps",
                     "Version": "bullseye-curl",
+                    "DownloadUrl": "https://hub.docker.com/_/buildpack-deps"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "other",
+                "Other": {
+                    "Name": "Docker Image: buildpack-deps",
+                    "Version": "noble-curl",
                     "DownloadUrl": "https://hub.docker.com/_/buildpack-deps"
                 }
             }
@@ -234,31 +297,21 @@
         },
         {
             "Component": {
+                "Type": "git",
+                "Git": {
+                    "Name": "vcpkg",
+                    "repositoryUrl": "https://github.com/microsoft/vcpkg",
+                    "commitHash": "e40d24cb149dd138e7c11d490834fa2c81298b32"
+                }
+            }
+        },
+        {
+            "Component": {
                 "Type": "other",
                 "Other": {
                     "Name": "Docker Image: buildpack-deps",
-                    "Version": "bionic-curl",
+                    "Version": "bookworm-curl",
                     "DownloadUrl": "https://hub.docker.com/_/buildpack-deps"
-                }
-            }
-        },
-        {
-            "Component": {
-                "Type": "git",
-                "Git": {
-                    "Name": "vcpkg",
-                    "repositoryUrl": "https://github.com/microsoft/vcpkg",
-                    "commitHash": "62fb5ef70474ca6d4efe6fb0887d25d3ac30b5a1"
-                }
-            }
-        },
-        {
-            "Component": {
-                "Type": "git",
-                "Git": {
-                    "Name": "vcpkg",
-                    "repositoryUrl": "https://github.com/microsoft/vcpkg",
-                    "commitHash": "8e82d67b78a6c7fe93bf25a3bfb595f01b2d7d7e"
                 }
             }
         },
@@ -277,7 +330,7 @@
                 "Type": "other",
                 "Other": {
                     "Name": "Docker Image: buildpack-deps",
-                    "Version": "buster-curl",
+                    "Version": "noble-curl",
                     "DownloadUrl": "https://hub.docker.com/_/buildpack-deps"
                 }
             }
@@ -298,16 +351,6 @@
                 "Other": {
                     "Name": "Docker Image: buildpack-deps",
                     "Version": "focal-curl",
-                    "DownloadUrl": "https://hub.docker.com/_/buildpack-deps"
-                }
-            }
-        },
-        {
-            "Component": {
-                "Type": "other",
-                "Other": {
-                    "Name": "Docker Image: buildpack-deps",
-                    "Version": "bionic-curl",
                     "DownloadUrl": "https://hub.docker.com/_/buildpack-deps"
                 }
             }
@@ -318,7 +361,7 @@
                 "Git": {
                     "Name": "nvm",
                     "repositoryUrl": "https://github.com/nvm-sh/nvm.git",
-                    "commitHash": "0ccd099bff8e384043883c4ae01b589794b13d72"
+                    "commitHash": "179d45050be0a71fd57591b0ed8aedf9b177ba10"
                 }
             }
         },
@@ -327,7 +370,7 @@
                 "Type": "other",
                 "Other": {
                     "Name": "Docker Image: mcr.microsoft.com/dotnet/sdk",
-                    "Version": "7.0-bullseye-slim",
+                    "Version": "9.0-bookworm-slim",
                     "DownloadUrl": "https://hub.docker.com/_/microsoft-dotnet-sdk"
                 }
             }
@@ -337,7 +380,7 @@
                 "Type": "other",
                 "Other": {
                     "Name": "Docker Image: mcr.microsoft.com/dotnet/sdk",
-                    "Version": "7.0-jammy",
+                    "Version": "9.0-noble",
                     "DownloadUrl": "https://hub.docker.com/_/microsoft-dotnet-sdk"
                 }
             }
@@ -347,7 +390,7 @@
                 "Type": "other",
                 "Other": {
                     "Name": "Docker Image: mcr.microsoft.com/dotnet/sdk",
-                    "Version": "6.0-bullseye-slim",
+                    "Version": "8.0-bookworm-slim",
                     "DownloadUrl": "https://hub.docker.com/_/microsoft-dotnet-sdk"
                 }
             }
@@ -357,7 +400,7 @@
                 "Type": "other",
                 "Other": {
                     "Name": "Docker Image: mcr.microsoft.com/dotnet/sdk",
-                    "Version": "6.0-jammy",
+                    "Version": "8.0-noble",
                     "DownloadUrl": "https://hub.docker.com/_/microsoft-dotnet-sdk"
                 }
             }
@@ -367,7 +410,7 @@
                 "Type": "other",
                 "Other": {
                     "Name": "Docker Image: mcr.microsoft.com/dotnet/sdk",
-                    "Version": "6.0-focal",
+                    "Version": "8.0-jammy",
                     "DownloadUrl": "https://hub.docker.com/_/microsoft-dotnet-sdk"
                 }
             }
@@ -377,7 +420,7 @@
                 "Type": "go",
                 "Go": {
                     "Name": "golang.org/x/tools/gopls",
-                    "Version": "0.11.0"
+                    "Version": "0.18.1"
                 }
             }
         },
@@ -386,7 +429,7 @@
                 "Type": "go",
                 "Go": {
                     "Name": "honnef.co/go/tools",
-                    "Version": "0.3.3"
+                    "Version": "0.5.1"
                 }
             }
         },
@@ -395,7 +438,7 @@
                 "Type": "go",
                 "Go": {
                     "Name": "golang.org/x/lint",
-                    "Version": "0.0.0-20210508222113-6edffad5e616"
+                    "Version": "0.0.0-20241112194109-818c5a804067"
                 }
             }
         },
@@ -404,7 +447,7 @@
                 "Type": "go",
                 "Go": {
                     "Name": "github.com/mgechev/revive",
-                    "Version": "1.2.5"
+                    "Version": "1.7.0"
                 }
             }
         },
@@ -413,7 +456,7 @@
                 "Type": "go",
                 "Go": {
                     "Name": "github.com/uudashr/gopkgs",
-                    "Version": "2.0.1+incompatible"
+                    "Version": "latest"
                 }
             }
         },
@@ -422,7 +465,7 @@
                 "Type": "go",
                 "Go": {
                     "Name": "github.com/ramya-rao-a/go-outline",
-                    "Version": "0.0.0-20210608161538-9736a4bde949"
+                    "Version": "latest"
                 }
             }
         },
@@ -431,7 +474,7 @@
                 "Type": "go",
                 "Go": {
                     "Name": "github.com/go-delve/delve",
-                    "Version": "1.20.1"
+                    "Version": "1.24.1"
                 }
             }
         },
@@ -446,10 +489,19 @@
         },
         {
             "Component": {
+                "Type": "go",
+                "Go": {
+                    "Name": "honnef.co/go/tools",
+                    "Version": "0.6.1"
+                }
+            }
+        },
+        {
+            "Component": {
                 "Type": "other",
                 "Other": {
                     "Name": "Docker Image: golang",
-                    "Version": "1.20-bullseye",
+                    "Version": "1.24-bookworm",
                     "DownloadUrl": "https://hub.docker.com/_/golang"
                 }
             }
@@ -459,7 +511,7 @@
                 "Type": "other",
                 "Other": {
                     "Name": "Docker Image: golang",
-                    "Version": "1.20-buster",
+                    "Version": "1.23-bookworm",
                     "DownloadUrl": "https://hub.docker.com/_/golang"
                 }
             }
@@ -469,7 +521,7 @@
                 "Type": "other",
                 "Other": {
                     "Name": "Docker Image: golang",
-                    "Version": "1.19-bullseye",
+                    "Version": "1.22-bookworm",
                     "DownloadUrl": "https://hub.docker.com/_/golang"
                 }
             }
@@ -479,7 +531,27 @@
                 "Type": "other",
                 "Other": {
                     "Name": "Docker Image: golang",
-                    "Version": "1.19-buster",
+                    "Version": "1.24-bullseye",
+                    "DownloadUrl": "https://hub.docker.com/_/golang"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "other",
+                "Other": {
+                    "Name": "Docker Image: golang",
+                    "Version": "1.23-bullseye",
+                    "DownloadUrl": "https://hub.docker.com/_/golang"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "other",
+                "Other": {
+                    "Name": "Docker Image: golang",
+                    "Version": "1.22-bullseye",
                     "DownloadUrl": "https://hub.docker.com/_/golang"
                 }
             }
@@ -509,7 +581,7 @@
                 "Type": "other",
                 "Other": {
                     "Name": "Eclipse Temurin",
-                    "Version": "1.8.0_362",
+                    "Version": "1.8.0_442",
                     "DownloadUrl": "https://adoptium.net/"
                 }
             }
@@ -519,7 +591,7 @@
                 "Type": "npm",
                 "Npm": {
                     "Name": "eslint",
-                    "Version": "8.35.0"
+                    "Version": "9.22.0"
                 }
             }
         },
@@ -529,7 +601,57 @@
                 "Git": {
                     "Name": "Oh My Zsh!",
                     "repositoryUrl": "https://github.com/ohmyzsh/ohmyzsh",
-                    "commitHash": "14978859c5b8d9385c9b836cd09c97cc08b6035b"
+                    "commitHash": "1c2127727af0ac452292f844ee32306f12906d03"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "other",
+                "Other": {
+                    "Name": "Docker Image: node",
+                    "Version": "22-bookworm",
+                    "DownloadUrl": "https://hub.docker.com/_/node"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "other",
+                "Other": {
+                    "Name": "Docker Image: node",
+                    "Version": "20-bookworm",
+                    "DownloadUrl": "https://hub.docker.com/_/node"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "other",
+                "Other": {
+                    "Name": "Docker Image: node",
+                    "Version": "18-bookworm",
+                    "DownloadUrl": "https://hub.docker.com/_/node"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "other",
+                "Other": {
+                    "Name": "Docker Image: node",
+                    "Version": "22-bullseye",
+                    "DownloadUrl": "https://hub.docker.com/_/node"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "other",
+                "Other": {
+                    "Name": "Docker Image: node",
+                    "Version": "20-bullseye",
+                    "DownloadUrl": "https://hub.docker.com/_/node"
                 }
             }
         },
@@ -545,56 +667,6 @@
         },
         {
             "Component": {
-                "Type": "other",
-                "Other": {
-                    "Name": "Docker Image: node",
-                    "Version": "16-bullseye",
-                    "DownloadUrl": "https://hub.docker.com/_/node"
-                }
-            }
-        },
-        {
-            "Component": {
-                "Type": "other",
-                "Other": {
-                    "Name": "Docker Image: node",
-                    "Version": "14-bullseye",
-                    "DownloadUrl": "https://hub.docker.com/_/node"
-                }
-            }
-        },
-        {
-            "Component": {
-                "Type": "other",
-                "Other": {
-                    "Name": "Docker Image: node",
-                    "Version": "18-buster",
-                    "DownloadUrl": "https://hub.docker.com/_/node"
-                }
-            }
-        },
-        {
-            "Component": {
-                "Type": "other",
-                "Other": {
-                    "Name": "Docker Image: node",
-                    "Version": "16-buster",
-                    "DownloadUrl": "https://hub.docker.com/_/node"
-                }
-            }
-        },
-        {
-            "Component": {
-                "Type": "other",
-                "Other": {
-                    "Name": "Docker Image: node",
-                    "Version": "14-buster",
-                    "DownloadUrl": "https://hub.docker.com/_/node"
-                }
-            }
-        },
-        {
-            "Component": {
                 "Type": "RubyGems",
                 "RubyGems": {}
             }
@@ -604,7 +676,7 @@
                 "Type": "RubyGems",
                 "RubyGems": {
                     "Name": "bundler",
-                    "Version": "2.4.7"
+                    "Version": "2.6.5"
                 }
             }
         },
@@ -613,7 +685,7 @@
                 "Type": "RubyGems",
                 "RubyGems": {
                     "Name": "jekyll",
-                    "Version": "4.3.2"
+                    "Version": "4.4.1"
                 }
             }
         },
@@ -622,7 +694,7 @@
                 "Type": "RubyGems",
                 "RubyGems": {
                     "Name": "github-pages",
-                    "Version": "228"
+                    "Version": "232"
                 }
             }
         },
@@ -632,7 +704,7 @@
                 "Git": {
                     "Name": "rbenv",
                     "repositoryUrl": "https://github.com/rbenv/rbenv.git",
-                    "commitHash": "0704e65781cea29c0e6abe5f175eaf4d21e6ebd2"
+                    "commitHash": "10e96bfc473c7459a447fbbda12164745a72fd37"
                 }
             }
         },
@@ -642,7 +714,7 @@
                 "Git": {
                     "Name": "ruby-build",
                     "repositoryUrl": "https://github.com/rbenv/ruby-build.git",
-                    "commitHash": "99cb5e3fa1bd09efda440d5e28e96952d5c965e0"
+                    "commitHash": "cb9c1decb3b7c3c0fcd8a4368bb6a492e631b570"
                 }
             }
         },
@@ -661,7 +733,7 @@
                 "Type": "other",
                 "Other": {
                     "Name": "Docker Image: mcr.microsoft.com/devcontainers/ruby",
-                    "Version": "2.7-bullseye",
+                    "Version": "3.3-bookworm",
                     "DownloadUrl": "https://github.com/devcontainers/images"
                 }
             }
@@ -671,7 +743,7 @@
                 "Type": "other",
                 "Other": {
                     "Name": "Docker Image: mcr.microsoft.com/devcontainers/ruby",
-                    "Version": "2.7-buster",
+                    "Version": "3.3-bullseye",
                     "DownloadUrl": "https://github.com/devcontainers/images"
                 }
             }
@@ -680,8 +752,26 @@
             "Component": {
                 "Type": "Pip",
                 "Pip": {
+                    "Name": "setuptools",
+                    "Version": "75.8.0"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "Pip",
+                "Pip": {
+                    "Name": "wheel",
+                    "Version": "0.45.1"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "Pip",
+                "Pip": {
                     "Name": "pylint",
-                    "Version": "2.16.2"
+                    "Version": "3.3.5"
                 }
             }
         },
@@ -690,7 +780,7 @@
                 "Type": "Pip",
                 "Pip": {
                     "Name": "flake8",
-                    "Version": "6.0.0"
+                    "Version": "7.1.2"
                 }
             }
         },
@@ -699,7 +789,7 @@
                 "Type": "Pip",
                 "Pip": {
                     "Name": "autopep8",
-                    "Version": "2.0.1"
+                    "Version": "2.3.2"
                 }
             }
         },
@@ -708,7 +798,7 @@
                 "Type": "Pip",
                 "Pip": {
                     "Name": "black",
-                    "Version": "23.1.0"
+                    "Version": "25.1.0"
                 }
             }
         },
@@ -717,7 +807,7 @@
                 "Type": "Pip",
                 "Pip": {
                     "Name": "yapf",
-                    "Version": "0.32.0"
+                    "Version": "0.43.0"
                 }
             }
         },
@@ -726,7 +816,7 @@
                 "Type": "Pip",
                 "Pip": {
                     "Name": "mypy",
-                    "Version": "1.0.1"
+                    "Version": "1.15.0"
                 }
             }
         },
@@ -744,7 +834,7 @@
                 "Type": "Pip",
                 "Pip": {
                     "Name": "pycodestyle",
-                    "Version": "2.10.0"
+                    "Version": "2.12.1"
                 }
             }
         },
@@ -753,7 +843,7 @@
                 "Type": "Pip",
                 "Pip": {
                     "Name": "bandit",
-                    "Version": "1.7.4"
+                    "Version": "1.8.3"
                 }
             }
         },
@@ -762,7 +852,7 @@
                 "Type": "Pip",
                 "Pip": {
                     "Name": "virtualenv",
-                    "Version": "20.20.0"
+                    "Version": "20.29.3"
                 }
             }
         },
@@ -771,7 +861,7 @@
                 "Type": "Pip",
                 "Pip": {
                     "Name": "pipx",
-                    "Version": "1.1.0"
+                    "Version": "1.7.1"
                 }
             }
         },
@@ -790,7 +880,7 @@
                 "Type": "other",
                 "Other": {
                     "Name": "Xdebug",
-                    "Version": "3.2.0",
+                    "Version": "3.4.2",
                     "DownloadUrl": "https://xdebug.org/"
                 }
             }
@@ -800,8 +890,58 @@
                 "Type": "other",
                 "Other": {
                     "Name": "Composer",
-                    "Version": "2.5.4",
+                    "Version": "2.8.6",
                     "DownloadUrl": "https://getcomposer.org/"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "other",
+                "Other": {
+                    "Name": "Docker Image: php",
+                    "Version": "8.4-apache-bookworm",
+                    "DownloadUrl": "https://hub.docker.com/_/php"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "other",
+                "Other": {
+                    "Name": "Docker Image: php",
+                    "Version": "8.3-apache-bookworm",
+                    "DownloadUrl": "https://hub.docker.com/_/php"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "other",
+                "Other": {
+                    "Name": "Docker Image: php",
+                    "Version": "8.2-apache-bookworm",
+                    "DownloadUrl": "https://hub.docker.com/_/php"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "other",
+                "Other": {
+                    "Name": "Docker Image: php",
+                    "Version": "8.4-apache-bullseye",
+                    "DownloadUrl": "https://hub.docker.com/_/php"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "other",
+                "Other": {
+                    "Name": "Docker Image: php",
+                    "Version": "8.3-apache-bullseye",
+                    "DownloadUrl": "https://hub.docker.com/_/php"
                 }
             }
         },
@@ -817,60 +957,80 @@
         },
         {
             "Component": {
-                "Type": "other",
-                "Other": {
-                    "Name": "Docker Image: php",
-                    "Version": "8.1-apache-bullseye",
-                    "DownloadUrl": "https://hub.docker.com/_/php"
-                }
-            }
-        },
-        {
-            "Component": {
-                "Type": "other",
-                "Other": {
-                    "Name": "Docker Image: php",
-                    "Version": "8.0-apache-bullseye",
-                    "DownloadUrl": "https://hub.docker.com/_/php"
-                }
-            }
-        },
-        {
-            "Component": {
-                "Type": "other",
-                "Other": {
-                    "Name": "Docker Image: php",
-                    "Version": "8.2-apache-buster",
-                    "DownloadUrl": "https://hub.docker.com/_/php"
-                }
-            }
-        },
-        {
-            "Component": {
-                "Type": "other",
-                "Other": {
-                    "Name": "Docker Image: php",
-                    "Version": "8.1-apache-buster",
-                    "DownloadUrl": "https://hub.docker.com/_/php"
-                }
-            }
-        },
-        {
-            "Component": {
-                "Type": "other",
-                "Other": {
-                    "Name": "Docker Image: php",
-                    "Version": "8.0-apache-buster",
-                    "DownloadUrl": "https://hub.docker.com/_/php"
-                }
-            }
-        },
-        {
-            "Component": {
                 "Type": "Pip",
                 "Pip": {
-                    "Name": "flake8",
-                    "Version": "5.0.4"
+                    "Name": "setuptools",
+                    "Version": "75.6.0"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "other",
+                "Other": {
+                    "Name": "Docker Image: python",
+                    "Version": "3.13-bookworm",
+                    "DownloadUrl": "https://hub.docker.com/_/python"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "other",
+                "Other": {
+                    "Name": "Docker Image: python",
+                    "Version": "3.12-bookworm",
+                    "DownloadUrl": "https://hub.docker.com/_/python"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "other",
+                "Other": {
+                    "Name": "Docker Image: python",
+                    "Version": "3.11-bookworm",
+                    "DownloadUrl": "https://hub.docker.com/_/python"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "other",
+                "Other": {
+                    "Name": "Docker Image: python",
+                    "Version": "3.10-bookworm",
+                    "DownloadUrl": "https://hub.docker.com/_/python"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "other",
+                "Other": {
+                    "Name": "Docker Image: python",
+                    "Version": "3.9-bookworm",
+                    "DownloadUrl": "https://hub.docker.com/_/python"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "other",
+                "Other": {
+                    "Name": "Docker Image: python",
+                    "Version": "3.13-bullseye",
+                    "DownloadUrl": "https://hub.docker.com/_/python"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "other",
+                "Other": {
+                    "Name": "Docker Image: python",
+                    "Version": "3.12-bullseye",
+                    "DownloadUrl": "https://hub.docker.com/_/python"
                 }
             }
         },
@@ -908,9 +1068,9 @@
             "Component": {
                 "Type": "other",
                 "Other": {
-                    "Name": "Docker Image: python",
-                    "Version": "3.8-bullseye",
-                    "DownloadUrl": "https://hub.docker.com/_/python"
+                    "Name": "Docker Image: ruby",
+                    "Version": "3.4-bookworm",
+                    "DownloadUrl": "https://hub.docker.com/_/ruby"
                 }
             }
         },
@@ -918,9 +1078,9 @@
             "Component": {
                 "Type": "other",
                 "Other": {
-                    "Name": "Docker Image: python",
-                    "Version": "3.7-bullseye",
-                    "DownloadUrl": "https://hub.docker.com/_/python"
+                    "Name": "Docker Image: ruby",
+                    "Version": "3.3-bookworm",
+                    "DownloadUrl": "https://hub.docker.com/_/ruby"
                 }
             }
         },
@@ -928,9 +1088,9 @@
             "Component": {
                 "Type": "other",
                 "Other": {
-                    "Name": "Docker Image: python",
-                    "Version": "3.11-buster",
-                    "DownloadUrl": "https://hub.docker.com/_/python"
+                    "Name": "Docker Image: ruby",
+                    "Version": "3.2-bookworm",
+                    "DownloadUrl": "https://hub.docker.com/_/ruby"
                 }
             }
         },
@@ -938,9 +1098,9 @@
             "Component": {
                 "Type": "other",
                 "Other": {
-                    "Name": "Docker Image: python",
-                    "Version": "3.10-buster",
-                    "DownloadUrl": "https://hub.docker.com/_/python"
+                    "Name": "Docker Image: ruby",
+                    "Version": "3.1-bookworm",
+                    "DownloadUrl": "https://hub.docker.com/_/ruby"
                 }
             }
         },
@@ -948,9 +1108,9 @@
             "Component": {
                 "Type": "other",
                 "Other": {
-                    "Name": "Docker Image: python",
-                    "Version": "3.9-buster",
-                    "DownloadUrl": "https://hub.docker.com/_/python"
+                    "Name": "Docker Image: ruby",
+                    "Version": "3.4-bullseye",
+                    "DownloadUrl": "https://hub.docker.com/_/ruby"
                 }
             }
         },
@@ -958,19 +1118,9 @@
             "Component": {
                 "Type": "other",
                 "Other": {
-                    "Name": "Docker Image: python",
-                    "Version": "3.8-buster",
-                    "DownloadUrl": "https://hub.docker.com/_/python"
-                }
-            }
-        },
-        {
-            "Component": {
-                "Type": "other",
-                "Other": {
-                    "Name": "Docker Image: python",
-                    "Version": "3.7-buster",
-                    "DownloadUrl": "https://hub.docker.com/_/python"
+                    "Name": "Docker Image: ruby",
+                    "Version": "3.3-bullseye",
+                    "DownloadUrl": "https://hub.docker.com/_/ruby"
                 }
             }
         },
@@ -996,70 +1146,10 @@
         },
         {
             "Component": {
-                "Type": "other",
-                "Other": {
-                    "Name": "Docker Image: ruby",
-                    "Version": "3.0-bullseye",
-                    "DownloadUrl": "https://hub.docker.com/_/ruby"
-                }
-            }
-        },
-        {
-            "Component": {
-                "Type": "other",
-                "Other": {
-                    "Name": "Docker Image: ruby",
-                    "Version": "2.7-bullseye",
-                    "DownloadUrl": "https://hub.docker.com/_/ruby"
-                }
-            }
-        },
-        {
-            "Component": {
-                "Type": "other",
-                "Other": {
-                    "Name": "Docker Image: ruby",
-                    "Version": "3.2-buster",
-                    "DownloadUrl": "https://hub.docker.com/_/ruby"
-                }
-            }
-        },
-        {
-            "Component": {
-                "Type": "other",
-                "Other": {
-                    "Name": "Docker Image: ruby",
-                    "Version": "3.1-buster",
-                    "DownloadUrl": "https://hub.docker.com/_/ruby"
-                }
-            }
-        },
-        {
-            "Component": {
-                "Type": "other",
-                "Other": {
-                    "Name": "Docker Image: ruby",
-                    "Version": "3.0-buster",
-                    "DownloadUrl": "https://hub.docker.com/_/ruby"
-                }
-            }
-        },
-        {
-            "Component": {
-                "Type": "other",
-                "Other": {
-                    "Name": "Docker Image: ruby",
-                    "Version": "2.7-buster",
-                    "DownloadUrl": "https://hub.docker.com/_/ruby"
-                }
-            }
-        },
-        {
-            "Component": {
                 "Type": "cargo",
                 "Cargo": {
                     "Name": "rustfmt",
-                    "Version": "1.5.1"
+                    "Version": "1.8.0"
                 }
             }
         },
@@ -1068,7 +1158,7 @@
                 "Type": "cargo",
                 "Cargo": {
                     "Name": "rust-analysis",
-                    "Version": "1.67.1"
+                    "Version": "1.85.0"
                 }
             }
         },
@@ -1077,7 +1167,7 @@
                 "Type": "cargo",
                 "Cargo": {
                     "Name": "rust-src",
-                    "Version": "1.67.1"
+                    "Version": "1.85.0"
                 }
             }
         },
@@ -1086,7 +1176,17 @@
                 "Type": "cargo",
                 "Cargo": {
                     "Name": "clippy",
-                    "Version": "1.67.1"
+                    "Version": "1.85.0"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "git",
+                "Git": {
+                    "Name": "Oh My Zsh!",
+                    "repositoryUrl": "https://github.com/ohmyzsh/ohmyzsh",
+                    "commitHash": "f97e871c33da57d20e1b0411da6b1674126192a9"
                 }
             }
         },
@@ -1095,7 +1195,7 @@
                 "Type": "other",
                 "Other": {
                     "Name": "Docker Image: rust",
-                    "Version": "1-buster",
+                    "Version": "1-bookworm",
                     "DownloadUrl": "https://hub.docker.com/_/rust"
                 }
             }
@@ -1115,7 +1215,7 @@
                 "Type": "npm",
                 "Npm": {
                     "Name": "tslint-to-eslint-config",
-                    "Version": "2.14.0"
+                    "Version": "2.14.3"
                 }
             }
         },
@@ -1124,7 +1224,57 @@
                 "Type": "npm",
                 "Npm": {
                     "Name": "typescript",
-                    "Version": "4.9.5"
+                    "Version": "5.8.2"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "other",
+                "Other": {
+                    "Name": "Docker Image: node",
+                    "Version": "22-bookworm",
+                    "DownloadUrl": "https://hub.docker.com/_/node"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "other",
+                "Other": {
+                    "Name": "Docker Image: node",
+                    "Version": "20-bookworm",
+                    "DownloadUrl": "https://hub.docker.com/_/node"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "other",
+                "Other": {
+                    "Name": "Docker Image: node",
+                    "Version": "18-bookworm",
+                    "DownloadUrl": "https://hub.docker.com/_/node"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "other",
+                "Other": {
+                    "Name": "Docker Image: node",
+                    "Version": "22-bullseye",
+                    "DownloadUrl": "https://hub.docker.com/_/node"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "other",
+                "Other": {
+                    "Name": "Docker Image: node",
+                    "Version": "20-bullseye",
+                    "DownloadUrl": "https://hub.docker.com/_/node"
                 }
             }
         },
@@ -1140,60 +1290,10 @@
         },
         {
             "Component": {
-                "Type": "other",
-                "Other": {
-                    "Name": "Docker Image: node",
-                    "Version": "16-bullseye",
-                    "DownloadUrl": "https://hub.docker.com/_/node"
-                }
-            }
-        },
-        {
-            "Component": {
-                "Type": "other",
-                "Other": {
-                    "Name": "Docker Image: node",
-                    "Version": "14-bullseye",
-                    "DownloadUrl": "https://hub.docker.com/_/node"
-                }
-            }
-        },
-        {
-            "Component": {
-                "Type": "other",
-                "Other": {
-                    "Name": "Docker Image: node",
-                    "Version": "18-buster",
-                    "DownloadUrl": "https://hub.docker.com/_/node"
-                }
-            }
-        },
-        {
-            "Component": {
-                "Type": "other",
-                "Other": {
-                    "Name": "Docker Image: node",
-                    "Version": "16-buster",
-                    "DownloadUrl": "https://hub.docker.com/_/node"
-                }
-            }
-        },
-        {
-            "Component": {
-                "Type": "other",
-                "Other": {
-                    "Name": "Docker Image: node",
-                    "Version": "14-buster",
-                    "DownloadUrl": "https://hub.docker.com/_/node"
-                }
-            }
-        },
-        {
-            "Component": {
                 "Type": "linux",
                 "Linux": {
                     "Name": "git-lfs",
-                    "Version": "3.3.0",
+                    "Version": "3.6.1",
                     "Distribution": "ubuntu",
                     "Release": "20.04",
                     "Pool-URL": "https://packagecloud.io/github/git-lfs/ubuntu",
@@ -1206,7 +1306,7 @@
                 "Type": "linux",
                 "Linux": {
                     "Name": "moby-cli",
-                    "Version": "20.10.23+azure-ubuntu20.04u2",
+                    "Version": "27.5.1-ubuntu20.04u1",
                     "Distribution": "ubuntu",
                     "Release": "20.04",
                     "Pool-URL": "https://packages.microsoft.com/repos/microsoft-ubuntu-focal-prod",
@@ -1219,7 +1319,7 @@
                 "Type": "linux",
                 "Linux": {
                     "Name": "moby-engine",
-                    "Version": "20.10.23+azure-ubuntu20.04u2",
+                    "Version": "27.5.1-ubuntu20.04u1",
                     "Distribution": "ubuntu",
                     "Release": "20.04",
                     "Pool-URL": "https://packages.microsoft.com/repos/microsoft-ubuntu-focal-prod",
@@ -1231,8 +1331,17 @@
             "Component": {
                 "Type": "Pip",
                 "Pip": {
+                    "Name": "numpy",
+                    "Version": "2.2.3"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "Pip",
+                "Pip": {
                     "Name": "pandas",
-                    "Version": "1.5.3"
+                    "Version": "2.2.3"
                 }
             }
         },
@@ -1241,7 +1350,7 @@
                 "Type": "Pip",
                 "Pip": {
                     "Name": "scipy",
-                    "Version": "1.10.1"
+                    "Version": "1.15.2"
                 }
             }
         },
@@ -1250,7 +1359,7 @@
                 "Type": "Pip",
                 "Pip": {
                     "Name": "matplotlib",
-                    "Version": "3.7.0"
+                    "Version": "3.10.1"
                 }
             }
         },
@@ -1259,7 +1368,7 @@
                 "Type": "Pip",
                 "Pip": {
                     "Name": "seaborn",
-                    "Version": "0.12.2"
+                    "Version": "0.13.2"
                 }
             }
         },
@@ -1268,7 +1377,7 @@
                 "Type": "Pip",
                 "Pip": {
                     "Name": "scikit-learn",
-                    "Version": "1.2.1"
+                    "Version": "1.6.1"
                 }
             }
         },
@@ -1277,16 +1386,7 @@
                 "Type": "Pip",
                 "Pip": {
                     "Name": "torch",
-                    "Version": "1.13.1"
-                }
-            }
-        },
-        {
-            "Component": {
-                "Type": "Pip",
-                "Pip": {
-                    "Name": "requests",
-                    "Version": "2.28.2"
+                    "Version": "2.6.0+cpu"
                 }
             }
         },
@@ -1295,7 +1395,7 @@
                 "Type": "Pip",
                 "Pip": {
                     "Name": "plotly",
-                    "Version": "5.13.1"
+                    "Version": "6.0.0"
                 }
             }
         },
@@ -1303,8 +1403,25 @@
             "Component": {
                 "Type": "Pip",
                 "Pip": {
-                    "Name": "jupyterlab-git",
-                    "Version": "0.41.0"
+                    "Name": "jupyterlab_git",
+                    "Version": "0.51.0"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "Pip",
+                "Pip": {
+                    "Name": "setuptools",
+                    "Version": "76.0.0"
+                }
+            }
+        },
+        {
+            "Component": {
+                "Type": "Pip",
+                "Pip": {
+                    "Name": "wheel"
                 }
             }
         },
@@ -1313,25 +1430,7 @@
                 "Type": "RubyGems",
                 "RubyGems": {
                     "Name": "rake",
-                    "Version": "13.0.6"
-                }
-            }
-        },
-        {
-            "Component": {
-                "Type": "RubyGems",
-                "RubyGems": {
-                    "Name": "ruby-debug-ide",
-                    "Version": "0.7.3"
-                }
-            }
-        },
-        {
-            "Component": {
-                "Type": "RubyGems",
-                "RubyGems": {
-                    "Name": "debase",
-                    "Version": "0.2.5.beta2"
+                    "Version": "13.2.1"
                 }
             }
         },
@@ -1341,7 +1440,7 @@
                 "Git": {
                     "Name": "Oh My Zsh!",
                     "repositoryUrl": "https://github.com/ohmyzsh/ohmyzsh",
-                    "commitHash": "14978859c5b8d9385c9b836cd09c97cc08b6035b"
+                    "commitHash": "1c2127727af0ac452292f844ee32306f12906d03"
                 }
             }
         },
@@ -1351,7 +1450,7 @@
                 "Git": {
                     "Name": "nvs",
                     "repositoryUrl": "https://github.com/jasongin/nvs",
-                    "commitHash": "6c5a5983e2bccae5ac2b217b69210ecf3cd560f1"
+                    "commitHash": "876afd0bbaa047b186330e0b066120ec217b0ae9"
                 }
             }
         },
@@ -1360,7 +1459,7 @@
                 "Type": "other",
                 "Other": {
                     "Name": "Xdebug",
-                    "Version": "3.2.0",
+                    "Version": "3.4.2",
                     "DownloadUrl": "https://xdebug.org/"
                 }
             }
@@ -1370,7 +1469,7 @@
                 "Type": "other",
                 "Other": {
                     "Name": "kubectl",
-                    "Version": "v1.26.2",
+                    "Version": "v1.32.2",
                     "DownloadUrl": "https://github.com/kubernetes/kubectl"
                 }
             }
@@ -1380,7 +1479,7 @@
                 "Type": "other",
                 "Other": {
                     "Name": "Helm",
-                    "Version": "3.11.1",
+                    "Version": "3.17.1",
                     "DownloadUrl": "https://github.com/helm/helm"
                 }
             }
@@ -1390,7 +1489,7 @@
                 "Type": "other",
                 "Other": {
                     "Name": "Docker Compose",
-                    "Version": "1.29.2",
+                    "Version": "2.33.1",
                     "DownloadUrl": "https://github.com/docker/compose"
                 }
             }
@@ -1400,7 +1499,7 @@
                 "Type": "other",
                 "Other": {
                     "Name": "GitHub CLI",
-                    "Version": "2.23.0",
+                    "Version": "2.68.1",
                     "DownloadUrl": "https://github.com/cli/cli"
                 }
             }
@@ -1410,7 +1509,7 @@
                 "Type": "other",
                 "Other": {
                     "Name": "Go",
-                    "Version": "1.20.1",
+                    "Version": "1.24.1",
                     "DownloadUrl": "https://golang.org/dl"
                 }
             }

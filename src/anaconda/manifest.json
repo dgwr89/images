@@ -1,5 +1,5 @@
 {
-	"version": "0.202.21",
+	"version": "1.2.3",
 	"build": {
 		"latest": true,
 		"rootDistro": "debian",
@@ -31,21 +31,21 @@
 			"numpy",
 			"certifi",
 			"setuptools",
-			"future",
 			"wheel",
 			"nbconvert",
-			"py"
+			"py",
+			"pyOpenssl",
+			"Werkzeug",
+			"requests",
+			"tornado",
+			"transformers",
+			"jupyter_server"
 		],
 		"other": {
 			"git": {},
 			"conda": {
 				"cgIgnore": true,
 				"path": "/opt/conda"
-			},
-			"anaconda": {
-				"cgIgnore": true,
-				"path": "/opt/conda",
-				"versionCommand": "conda list anaconda$ | grep -oP 'anaconda\\s+\\K[^\\s]+'"
 			}
 		},
 		"languages": {
